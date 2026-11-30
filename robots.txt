@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kaylee7-ai.github.io/divine-eagle-logistics/sitemap.xml
